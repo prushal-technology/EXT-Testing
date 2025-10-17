@@ -1,5 +1,5 @@
 describe("Login and Logout Test with Fixture", () => {
-  // Ignore uncaught exceptions from the app
+
   Cypress.on("uncaught:exception", (err, runnable) => {
     return false; // Prevents Cypress from failing the test
   });
