@@ -5,13 +5,13 @@ describe("Login Test", () => {
 
     cy.get('input[placeholder="Enter your email"]', { timeout: 10000 })
       .should("be.visible")
-      .type("dummygenerator3@exgglobal.com");
+      .type("005iipt@gmail.in");
 
     cy.get('input[placeholder="Enter your password"]', { timeout: 10000 })
       .should("be.visible")
       .type("Password");
 
-    cy.contains("label", "Generator").click();
+    cy.contains("label", "Consumer").click();
     cy.get('button[type="submit"]').click();
 
     // Optional: Verify login success
